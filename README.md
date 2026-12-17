@@ -16,6 +16,7 @@ Small developer utilities — hosted on GitHub Pages, no dependencies, no build 
 | **Timestamp** | Live Unix clock, convert timestamp → date or date → timestamp |
 | **JSON Formatter** | Pretty-print or minify JSON with syntax highlighting |
 | **File Size** | Convert between bit, byte, KB/KiB, MB/MiB, GB/GiB… — decimal and binary |
+| **HTML Preview** | Paste HTML and preview it live in a sandbox — console output, viewport widths, shareable link |
 
 ## Stack
 
